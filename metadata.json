@@ -1,0 +1,6 @@
+{
+  "name": "Relatório Técnico ALVO",
+  "description": "Aplicativo PWA para geração, assinatura digital, PDF e compartilhamento de relatórios técnicos da ALVO Segurança Facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

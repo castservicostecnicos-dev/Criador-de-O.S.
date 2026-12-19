@@ -1,0 +1,11 @@
+node_modules
+dist
+data
+.env
+.env.local
+.wrangler
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store

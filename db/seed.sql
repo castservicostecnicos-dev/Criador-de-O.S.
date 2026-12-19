@@ -1,0 +1,60 @@
+-- Seed inicial multiempresa: ALVO Segurança Facilities como empresa padrão + 31 postos
+-- Você pode adicionar outras empresas (ex.: SJC Soluções, Cast) diretamente em Cadastros -> Empresas.
+
+INSERT OR IGNORE INTO empresas (
+  id, nome_fantasia, subtitulo, razao_social, cnpj, telefone, email, endereco,
+  titulo_documento, texto_validade, logo_data_url,
+  cor_topo, cor_primaria, cor_secundaria, ativo, padrao, created_at, updated_at
+) VALUES (
+  'emp-alvo',
+  'ALVO',
+  'SEGURANÇA FACILITIES',
+  'Oliveira & Oliveira Serviços de Segurança LTDA',
+  '24.263.319/0002-59',
+  '',
+  '',
+  '',
+  'RELATÓRIO TÉCNICO',
+  'Válido como comprovante de serviço',
+  NULL,
+  '#0A0A0A',
+  '#D91B23',
+  '#0F2942',
+  1,
+  1,
+  datetime('now'),
+  datetime('now')
+);
+
+INSERT OR IGNORE INTO condominios (id, empresa_id, nome, sindico, zelador, created_at, updated_at) VALUES
+  ('posto-01', 'emp-alvo', 'Base', '', '', datetime('now'), datetime('now')),
+  ('posto-02', 'emp-alvo', 'Boa Esperança', '', '', datetime('now'), datetime('now')),
+  ('posto-03', 'emp-alvo', 'California', '', '', datetime('now'), datetime('now')),
+  ('posto-04', 'emp-alvo', 'Campo di Florenca', '', '', datetime('now'), datetime('now')),
+  ('posto-05', 'emp-alvo', 'Campo di Milani', '', '', datetime('now'), datetime('now')),
+  ('posto-06', 'emp-alvo', 'Campo di Oviedo', '', '', datetime('now'), datetime('now')),
+  ('posto-07', 'emp-alvo', 'Campo di Ravi', '', '', datetime('now'), datetime('now')),
+  ('posto-08', 'emp-alvo', 'Campo di Viena', '', '', datetime('now'), datetime('now')),
+  ('posto-09', 'emp-alvo', 'Campo Felice', '', '', datetime('now'), datetime('now')),
+  ('posto-10', 'emp-alvo', 'Campos Gerais', '', '', datetime('now'), datetime('now')),
+  ('posto-11', 'emp-alvo', 'Choice Vale', '', '', datetime('now'), datetime('now')),
+  ('posto-12', 'emp-alvo', 'Delta Center', '', '', datetime('now'), datetime('now')),
+  ('posto-13', 'emp-alvo', 'Di Milani', '', '', datetime('now'), datetime('now')),
+  ('posto-14', 'emp-alvo', 'Edifício Saveiro', '', '', datetime('now'), datetime('now')),
+  ('posto-15', 'emp-alvo', 'Esplanada Palace', '', '', datetime('now'), datetime('now')),
+  ('posto-16', 'emp-alvo', 'Girassol', '', '', datetime('now'), datetime('now')),
+  ('posto-17', 'emp-alvo', 'Harmonia', '', '', datetime('now'), datetime('now')),
+  ('posto-18', 'emp-alvo', 'Jardim América', '', '', datetime('now'), datetime('now')),
+  ('posto-19', 'emp-alvo', 'Jardim Sul II', '', '', datetime('now'), datetime('now')),
+  ('posto-20', 'emp-alvo', 'Mirante Flamboyant', '', '', datetime('now'), datetime('now')),
+  ('posto-21', 'emp-alvo', 'Morada Paulista', '', '', datetime('now'), datetime('now')),
+  ('posto-22', 'emp-alvo', 'Net Offices', '', '', datetime('now'), datetime('now')),
+  ('posto-23', 'emp-alvo', 'New Port', '', '', datetime('now'), datetime('now')),
+  ('posto-24', 'emp-alvo', 'Palmeiras', '', '', datetime('now'), datetime('now')),
+  ('posto-25', 'emp-alvo', 'Passaredo', '', '', datetime('now'), datetime('now')),
+  ('posto-26', 'emp-alvo', 'Porto Régio', '', '', datetime('now'), datetime('now')),
+  ('posto-27', 'emp-alvo', 'Residencial Eviva', '', '', datetime('now'), datetime('now')),
+  ('posto-28', 'emp-alvo', 'Spazio Colorato', '', '', datetime('now'), datetime('now')),
+  ('posto-29', 'emp-alvo', 'Texas', '', '', datetime('now'), datetime('now')),
+  ('posto-30', 'emp-alvo', 'The Gold', '', '', datetime('now'), datetime('now')),
+  ('posto-31', 'emp-alvo', 'Villa Carmel', '', '', datetime('now'), datetime('now'));

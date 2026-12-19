@@ -1,0 +1,15 @@
+name = "relatorio-tecnico-alvo"
+compatibility_date = "2025-05-01"
+pages_build_output_dir = "dist"
+
+# Binding do banco de dados Cloudflare D1
+# Substitua database_id pelo ID retornado por: npx wrangler d1 create alvo-relatorios-db
+[[d1_databases]]
+binding = "DB"
+database_name = "alvo-relatorios-db"
+database_id = "SUBSTITUA_PELO_SEU_DATABASE_ID"
+
+# Variáveis de ambiente (NÃO coloque senhas reais neste arquivo!)
+# Configure APP_PASSWORD e SESSION_SECRET pelo painel do Cloudflare Pages ou via:
+# npx wrangler pages secret put APP_PASSWORD
+# npx wrangler pages secret put SESSION_SECRET
